@@ -13,8 +13,6 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 * http://twiki.org/
 * https://www.mediawiki.org/wiki/MediaWiki
 
-## Unanswered questions
-
 ## Scope
 **MVP/Beta Features (for GM)**
 * Show edit and stats box at footer of wiki entry.
@@ -29,6 +27,18 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 * What type of editor do we want to offer for wiki entries? Backend? Text field? What about image uploads?
 * Do we have a post type for wiki pages, or allow any post type to become a WIKI?
 * Do we force registration, enable guest edits, or make this optional?
+* Do we support markdown?
+* History viewer on frontend?
+* TOC?
+* Detect internal links?
+* Feeds?
 
-## Future
+`For reference, MediaWiki offers at least four different kinds of RSS feeds that could be useful here:`
+
+`All changes to an individual page`
+`All changes to the entire site / collection of pages`
+`All changes to pages that you’ve added to a personal page watchlist`
+`Recently created pages`
+
+**Future**
 * Anything else.
