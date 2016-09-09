@@ -33,12 +33,12 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 * Detect internal links?
 * Feeds?
 
-`For reference, MediaWiki offers at least four different kinds of RSS feeds that could be useful here:`
-
-`All changes to an individual page`
-`All changes to the entire site / collection of pages`
-`All changes to pages that you’ve added to a personal page watchlist`
-`Recently created pages`
+> For reference, MediaWiki offers at least four different kinds of RSS feeds that could be useful here:
+>
+>>All changes to an individual page
+>>All changes to the entire site / collection of pages
+>>All changes to pages that you’ve added to a personal page watchlist
+>>Recently created pages
 
 **Future**
 * Anything else.
