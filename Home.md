@@ -11,3 +11,11 @@ The truth is because bliki.com was registered in 1999 and is unavailable. Howeve
 A blicki is platform on which anyone can share knowledge. The blicki shows how the knowledge evolved and makes it easy for contributors to keep the evolution revolution going.
 
 Welcome.
+
+## FAQs
+
+* What if someone shares false knowledge or something that shouldn't be on the Blicki?
+New entries will be submitted for moderation by an appointed admin. Edits to entries will send a notification to the admin to review.
+
+* Do I have to use the wiki markdown language to contribute?
+Nah - we're adding a front-end blog editor, so you can leave the brackets behind.
