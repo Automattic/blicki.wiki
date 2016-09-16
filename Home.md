@@ -15,7 +15,9 @@ Welcome.
 ## FAQs
 
 * What if someone shares false knowledge or something that shouldn't be on the Blicki?
+
 New entries will be submitted for moderation by an appointed admin. Edits to entries will send a notification to the admin to review.
 
 * Do I have to use the wiki markdown language to contribute?
+
 Nah - we're adding a front-end blog editor, so you can leave the brackets behind.
