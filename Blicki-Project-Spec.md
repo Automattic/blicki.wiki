@@ -18,19 +18,19 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 * Show edit and stats box at footer of wiki entry.
 * Edit wiki entry.
 * Diff viewer with link to approve or reject an edit.
-* Choose roles who can edit.
+* Anyone can edit (the site can be set to private). Do not require login.
 * Choose roles who can approve edits.
-* Count how many revisions have been made and by whom.
+* Count how many revisions have been made and by whom. Display revision history on front end.
 * Action hooks during wiki-related events to allow notifications to be added in the future.
+* Front-end Editor.
+* Image uploads: No. Use hyperlinks.
+* Custom post type for that becomes a WIKI.
+* Detect Internal Links
+* Table of Contents
 
 **Unanswered questions**
-* What type of editor do we want to offer for wiki entries? Backend? Text field? What about image uploads?
-* Do we have a post type for wiki pages, or allow any post type to become a WIKI?
-* Do we force registration, enable guest edits, or make this optional?
+
 * Do we support markdown?
-* History viewer on frontend?
-* TOC?
-* Detect internal links?
 * Feeds?
 
 > For reference, MediaWiki offers at least four different kinds of RSS feeds that could be useful here:
@@ -41,4 +41,5 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 >* Recently created pages
 
 **Future**
-* Anything else.
+* Add options to make it so anyone can edit or restrict.
+* Add options for new post flow: If new posts published right away and then moderated, or are they sent straight to moderator and shown as pending.
