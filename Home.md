@@ -7,6 +7,6 @@ The truth is because bliki.com was registered in 1999 and is unavailable. Howeve
 What's the purpose of a Blicki?
 It's a Knowledge Evolution Revolution. 
 
-A blicki is platform on which anyone can share knowledge. The blicki shows how that evolved, and it makes it easy to further evolve that knowledge.
+A blicki is platform on which anyone can share knowledge. The blicki shows how that evolved, and it makes it easy for contributors to further evolve that knowledge.
 
 Welcome.
