@@ -16,9 +16,8 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 ## Scope
 **MVP/Beta Features (for GM)**
 * Show edit and stats box at footer of wiki entry.
-* Edit wiki entry.
 * Diff viewer with link to approve or reject an edit.
-* Anyone can edit (the site can be set to private). Do not require login.
+* Anyone can edit or create new entry (the site can be set to private). Do not require login.
 * Choose roles who can approve edits.
 * Count how many revisions have been made and by whom. Display revision history on front end.
 * Action hooks during wiki-related events to allow notifications to be added in the future.
@@ -43,3 +42,4 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 **Future**
 * Add options to make it so anyone can edit or restrict.
 * Add options for new post flow: If new posts published right away and then moderated, or are they sent straight to moderator and shown as pending.
+* Manage SPAM entries for public sites.
