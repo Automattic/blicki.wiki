@@ -26,7 +26,7 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 * Custom post type for that becomes a WIKI.
 * Detect Internal Links
 * Table of Contents
-* Entries have category option.
+* Entries have topics option.
 
 **Unanswered questions**
 
