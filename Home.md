@@ -21,3 +21,7 @@ New entries will be submitted for moderation by an appointed admin. Edits to ent
 * Do I have to use the wiki markdown language to contribute?
 
 Nah - we're adding a front-end blog editor, so you can leave the brackets behind.
+
+* Does the Blicki have a theme song?
+
+Of course! That blicki. That blicki wiki.
