@@ -7,7 +7,7 @@ That is the Blicki.
 ## What's the purpose of a Blicki?
 ### It's a Knowledge Evolution Revolution. 
 
-A blicki is platform on which anyone can share knowledge. The blicki shows how the knowledge evolved and makes it easy for contributors to keep the evolution revolution going.
+A blicki is platform on which anyone can share knowledge. The blicki shows how information evolves and makes it easy for contributors to keep the evolution revolution going.
 
 Welcome.
 
