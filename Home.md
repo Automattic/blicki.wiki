@@ -27,5 +27,5 @@ Of course! That blicki. That blicki wiki.
 
 * Why is there a C in Blicki?
 
-The truth is because bliki.com was registered in 1999 and is unavailable. However, the C marks something new being generated out of two other entities, a Blog and a Wiki.
+The C stands for Collaboration. Working together generates something new out existing entities (like a Blog and a Wiki). _Also bliki.com was registered in 1999 and is unavailable. _
 
