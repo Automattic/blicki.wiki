@@ -1,4 +1,4 @@
-# Fun facts that may or may not be true. PLZ contribute fact checks on the Wiki.
+# Fun facts that may or may not be true. PLZ contribute fact checks on the Blicki.
 
 * Did you know cabbage was a key contributor to Magellan's voyage around the world? Magellan's crew operated on a shoestring budget and could only afford cabbage as their staple. Other crews could afford more tasty food stocks, but without the abundance of cabbage, they didn't get enough vitamin C and developed scurvy. Magellan's crew never got scurvy.
 
