@@ -1,4 +1,4 @@
-Fun facts that may or may not be true. PLZ contribute fact checks on the Wiki.
+# Fun facts that may or may not be true. PLZ contribute fact checks on the Wiki.
 
 * Did you know cabbage was a key contributor to Magellan's voyage around the world? Magellan's crew operated on a shoestring budget and could only afford cabbage as their staple. Other crews could afford more tasty food stocks, but without the abundance of cabbage, they didn't get enough vitamin C and developed scurvy. Magellan's crew never got scurvy.
 
@@ -10,6 +10,9 @@ Fun facts that may or may not be true. PLZ contribute fact checks on the Wiki.
 	Caveat: cold water does not boil faster than hot water.
 
 * Audrey Hepburn was a spy during WWII. She was a young teenager at the time and hid notes in her shoes to run messages for the resistance.
+
+
+# New Page
 
 * John Lennon had very poor eyesight, but he never wore glasses because they were dorky - that is, until he saw Buddy Holly perform and realized glasses could be cool. He wore his own for his next performance and saw his audience for the first time. 
 
@@ -25,6 +28,8 @@ Fun facts that may or may not be true. PLZ contribute fact checks on the Wiki.
 Most of the deaths that occurred that night were due to alcohol poisoning.
 
 * This is gross: In ancient greece, it was common to bathe using oil instead of water. Oil binds to dirt, so they would cover their skin in oil and clean it all off with a skin scraper. I'm sure their skin was always moisturized in the arid hills of Greece.
+
+# New Page
 
 * The holes in swiss cheese have been shrinking over the past 20 years. No one knew why until recently. It turns out, the holes are caused due to a chemical release that happens when hay is caught in that particular cheese making process, but that process has been getting more and more sanitary.
 
