@@ -13,6 +13,8 @@ The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-
 * http://twiki.org/
 * https://www.mediawiki.org/wiki/MediaWiki
 * https://wordpress.org/plugins/wikiwords/ - scans for internal links
+
+
 ## Scope
 **MVP/Beta Features (for GM)**
 * Show edit and stats box at footer of wiki entry.
