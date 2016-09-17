@@ -1,9 +1,8 @@
 # Welcome to the blicki wiki!
 
-## Why is there a C in Blicki?
+Imagine Automattic is Hogwarts, and you're wandering through the Room of Requirement and see an item as precious as Rowena Ravenclaw's diadem.
 
-The truth is because bliki.com was registered in 1999 and is unavailable. However, the C marks something new being generated out of two other entities, a Blog and a Wiki.
-
+That is the Blicki. 
 
 ## What's the purpose of a Blicki?
 ### It's a Knowledge Evolution Revolution. 
@@ -25,3 +24,8 @@ Nah - we're adding a front-end blog editor, so you can leave the brackets behind
 * Does the Blicki have a theme song?
 
 Of course! That blicki. That blicki wiki.
+
+* Why is there a C in Blicki?
+
+The truth is because bliki.com was registered in 1999 and is unavailable. However, the C marks something new being generated out of two other entities, a Blog and a Wiki.
+
