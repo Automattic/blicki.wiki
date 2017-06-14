@@ -1,6 +1,6 @@
 # About this project
 
-The idea ([from here](https://updateomattic.wordpress.com/2016/07/01/keeping-up-with-the-field-guide-updates/#comment-83299)) is a moderated wiki, where anyone in the world could submit edits, but only editors could approve. This would be great for quality controlling wikis and keeping trolls from editing wiki entries!
+The idea is a moderated wiki, where anyone in the world could submit edits, but only editors could approve. This would be great for quality controlling wikis and keeping trolls from editing wiki entries!
 
 [Blicki](http://blicki.com/) will be a WP plugin. The beta version will be created during the GM.
 
